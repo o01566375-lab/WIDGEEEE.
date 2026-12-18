@@ -27,10 +27,33 @@
                 <action android:name="android.intent.action.BATTERY_LOW" />
                 <action android:name="android.intent.action.BATTERY_OKAY" />
             </intent-filter>
-
             <meta-data
                 android:name="android.appwidget.provider"
                 android:resource="@xml/widget_cyber_clock_info" />
+        </receiver>
+
+        <receiver
+            android:name=".WideCardWidget"
+            android:exported="true"
+            android:label="Matte Wide Card">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_wide_card_info" />
+        </receiver>
+
+        <receiver
+            android:name=".TileWidget"
+            android:exported="true"
+            android:label="Matte Date Tile">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_tile_info" />
         </receiver>
 
     </application>
